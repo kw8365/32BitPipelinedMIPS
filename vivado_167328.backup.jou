@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Dec  1 21:31:23 2025
+# Process ID         : 167328
+# Current directory  : E:/DSD2Mips/project_1
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent148384 E:\DSD2Mips\project_1\project_1.xpr
+# Log file           : E:/DSD2Mips/project_1/vivado.log
+# Journal file       : E:/DSD2Mips/project_1\vivado.jou
+# Running On         : kiefer
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16438 MB
+# Swap memory        : 15569 MB
+# Total Virtual      : 32007 MB
+# Available Virtual  : 5367 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/DSD2Mips/project_1/project_1.xpr
+update_compile_order -fileset sources_1

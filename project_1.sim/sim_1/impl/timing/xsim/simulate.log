@@ -1,0 +1,43 @@
+Time resolution is 1 ps
+Note: CHECKING: ADDI
+Time: 150 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] ADDI Result: 20
+Time: 220 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: ADD
+Time: 220 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] ADD Result: 35
+Time: 300 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: SUB
+Time: 300 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] SUB Result: 5
+Time: 340 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: AND
+Time: 340 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] AND Result: 4
+Time: 380 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: OR
+Time: 380 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] OR Result: 31
+Time: 420 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: XOR
+Time: 420 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] XOR Result: 27
+Time: 460 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: MULTU
+Time: 460 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] MULTU Result: 300
+Time: 500 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: SLL
+Time: 500 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] SLL Result: 320
+Time: 540 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: SRL
+Time: 540 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] SRL Result: 1
+Time: 580 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: CHECKING: SRA
+Time: 620 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note:   [PASS] SRA Result: -1
+Time: 660 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd
+Note: ALL CHECKS DONE
+Time: 660 ns  Iteration: 0  Process: /MIPS_TB/line__55  File: E:/DSD2Mips/project_1/project_1.srcs/sim_1/new/MipsTB.vhd

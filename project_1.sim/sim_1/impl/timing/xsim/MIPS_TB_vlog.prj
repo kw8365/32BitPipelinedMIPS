@@ -1,0 +1,6 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "C:/Xilinx/2025.1/Vivado/data/rsb/busdef" --include "../../../../../project_1.ip_user_files/ipstatic" \
+"MIPS_TB_time_impl.v" \
+
+# Do not sort compile order
+nosort

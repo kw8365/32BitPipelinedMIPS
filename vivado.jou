@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Fri Dec  5 13:04:50 2025
+# Process ID: 18392
+# Current directory: D:/DSD2Mips/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent20452 D:\DSD2Mips\project_1\project_1.xpr
+# Log file: D:/DSD2Mips/project_1/vivado.log
+# Journal file: D:/DSD2Mips/project_1\vivado.jou
+# Running On        :GLE-3460-10
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency     :3418 MHz
+# CPU Physical cores:16
+# CPU Logical cores :24
+# Host memory       :16853 MB
+# Swap memory       :2278 MB
+# Total Virtual     :19131 MB
+# Available Virtual :4962 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/DSD2Mips/project_1/project_1.xpr

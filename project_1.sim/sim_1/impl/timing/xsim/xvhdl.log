@@ -1,0 +1,8 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/DataMemory.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'data_memory'
+INFO: [VRFC 10-163] Analyzing VHDL file "E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/MemoryStage.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'memory_stage'
+INFO: [VRFC 10-163] Analyzing VHDL file "E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/WriteBackStage.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'writeback_stage'
+INFO: [VRFC 10-163] Analyzing VHDL file "E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/alu.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'alu'

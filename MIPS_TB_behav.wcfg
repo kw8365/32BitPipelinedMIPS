@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="MIPS_TB_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="MIPS_TB" />
+            <top_module name="globals" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="3,000.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="3,619.001 ns"></ZoomEndTime>
+      <Cursor1Time time="3,414.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="114"></NameColumnWidth>
+      <ValueColumnWidth column_width="95"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject fp_name="/MIPS_TB/clk_s" type="logic">
+      <obj_property name="ElementShortName">clk_s</obj_property>
+      <obj_property name="ObjectShortName">clk_s</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/rst_s" type="logic">
+      <obj_property name="ElementShortName">rst_s</obj_property>
+      <obj_property name="ObjectShortName">rst_s</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/switches_s" type="array">
+      <obj_property name="ElementShortName">switches_s[15:0]</obj_property>
+      <obj_property name="ObjectShortName">switches_s[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/Out_ALU_s" type="array">
+      <obj_property name="ElementShortName">Out_ALU_s[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Out_ALU_s[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/Active_Digit_s" type="array">
+      <obj_property name="ElementShortName">Active_Digit_s[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Active_Digit_s[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/Seven_Seg_Digit_s" type="array">
+      <obj_property name="ElementShortName">Seven_Seg_Digit_s[6:0]</obj_property>
+      <obj_property name="ObjectShortName">Seven_Seg_Digit_s[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/UUT/IF_Stage/Instruction" type="array">
+      <obj_property name="ElementShortName">Instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/UUT/EX_Stage/RegWrite" type="logic">
+      <obj_property name="ElementShortName">RegWrite</obj_property>
+      <obj_property name="ObjectShortName">RegWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MIPS_TB/UUT/EX_Stage/ALUResult" type="array">
+      <obj_property name="ElementShortName">ALUResult[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUResult[31:0]</obj_property>
+   </wvobject>
+</wave_config>

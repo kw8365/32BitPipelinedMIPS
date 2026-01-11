@@ -1,0 +1,427 @@
+
+*** Running vivado
+    with args -log Basys3_Lab7_Top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Basys3_Lab7_Top.tcl
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Fri Dec  5 13:58:25 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Basys3_Lab7_Top.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:37 . Memory (MB): peak = 493.840 ; gain = 213.766
+Command: read_checkpoint -auto_incremental -incremental E:/DSD2Mips/project_1/project_1.srcs/utils_1/imports/synth_1/Basys3_Top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from E:/DSD2Mips/project_1/project_1.srcs/utils_1/imports/synth_1/Basys3_Top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Basys3_Lab7_Top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 6296
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1188.113 ; gain = 494.426
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Basys3_Lab7_Top' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Basys3.vhd:17]
+INFO: [Synth 8-3491] module 'clk_wiz_0' declared at 'E:/DSD2Mips/project_1/project_1.runs/synth_1/.Xil/Vivado-82400-kiefer/realtime/clk_wiz_0_stub.v:6' bound to instance 'clkgen' of component 'clk_wiz_0' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Basys3.vhd:64]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [E:/DSD2Mips/project_1/project_1.runs/synth_1/.Xil/Vivado-82400-kiefer/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [E:/DSD2Mips/project_1/project_1.runs/synth_1/.Xil/Vivado-82400-kiefer/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-3491] module 'MIPS' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Mips.vhd:6' bound to instance 'U_MIPS' of component 'MIPS' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Basys3.vhd:75]
+INFO: [Synth 8-638] synthesizing module 'MIPS' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Mips.vhd:20]
+INFO: [Synth 8-3491] module 'InstructionFetch' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionFetch.vhd:5' bound to instance 'IF_Stage' of component 'InstructionFetch' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Mips.vhd:151]
+INFO: [Synth 8-638] synthesizing module 'InstructionFetch' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionFetch.vhd:13]
+INFO: [Synth 8-3491] module 'InstructionMemory_V2' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionMemory.vhd:5' bound to instance 'IM' of component 'InstructionMemory_V2' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionFetch.vhd:32]
+INFO: [Synth 8-638] synthesizing module 'InstructionMemory_V2' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionMemory.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'InstructionMemory_V2' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionMemory.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'InstructionFetch' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionFetch.vhd:13]
+INFO: [Synth 8-3491] module 'InstructionDecode' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionDecode.vhd:5' bound to instance 'ID_Stage' of component 'InstructionDecode' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Mips.vhd:159]
+INFO: [Synth 8-638] synthesizing module 'InstructionDecode' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionDecode.vhd:25]
+INFO: [Synth 8-3491] module 'ControlUnit' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ControlUnit.vhd:5' bound to instance 'CU_inst' of component 'ControlUnit' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionDecode.vhd:55]
+INFO: [Synth 8-638] synthesizing module 'ControlUnit' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ControlUnit.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'ControlUnit' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ControlUnit.vhd:18]
+INFO: [Synth 8-3491] module 'RegisterFile' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/RegisterFile.vhd:5' bound to instance 'RF_inst' of component 'RegisterFile' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionDecode.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'RegisterFile' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/RegisterFile.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'RegisterFile' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/RegisterFile.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'InstructionDecode' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/InstructionDecode.vhd:25]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'ExecuteStage' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ExecuteStage.vhd:5' bound to instance 'EX_Stage' of component 'ExecuteStage' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Mips.vhd:180]
+INFO: [Synth 8-638] synthesizing module 'ExecuteStage' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ExecuteStage.vhd:30]
+	Parameter N bound to: 32 - type: integer 
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'alu' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/alu.vhd:5' bound to instance 'ALU_Unit' of component 'alu' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ExecuteStage.vhd:45]
+INFO: [Synth 8-638] synthesizing module 'alu' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/alu.vhd:15]
+	Parameter N bound to: 32 - type: integer 
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'Multiplier' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:4' bound to instance 'Mult_Unit' of component 'Multiplier' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/alu.vhd:41]
+INFO: [Synth 8-638] synthesizing module 'Multiplier' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:13]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'HA' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:4' bound to instance 'ha_col0' of component 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:9]
+INFO: [Synth 8-256] done synthesizing module 'HA' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:9]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-638] synthesizing module 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'FullAdder' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:17]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_last' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:71]
+INFO: [Synth 8-3491] module 'HA' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:4' bound to instance 'ha_col0' of component 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:48]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_last' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:71]
+INFO: [Synth 8-3491] module 'HA' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:4' bound to instance 'ha_col0' of component 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:48]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_last' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:71]
+INFO: [Synth 8-3491] module 'HA' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:4' bound to instance 'ha_col0' of component 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:48]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_last' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:71]
+INFO: [Synth 8-3491] module 'HA' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:4' bound to instance 'ha_col0' of component 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:48]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_last' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:71]
+INFO: [Synth 8-3491] module 'HA' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/HA.vhd:4' bound to instance 'ha_col0' of component 'HA' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:48]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Synth 8-3491] module 'FullAdder' declared at 'E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/FullAdder.vhd:7' bound to instance 'fa_cols' of component 'FullAdder' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:60]
+INFO: [Common 17-14] Message 'Synth 8-3491' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-256] done synthesizing module 'Multiplier' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Multiplier.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'alu' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/alu.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'ExecuteStage' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/ExecuteStage.vhd:30]
+INFO: [Synth 8-638] synthesizing module 'memory_stage' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/MemoryStage.vhd:26]
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter ADDR_SPACE bound to: 10 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'data_memory' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/DataMemory.vhd:21]
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter ADDR_SPACE bound to: 10 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'data_memory' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/DataMemory.vhd:21]
+INFO: [Synth 8-256] done synthesizing module 'memory_stage' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/MemoryStage.vhd:26]
+INFO: [Synth 8-638] synthesizing module 'writeback_stage' [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/WriteBackStage.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'writeback_stage' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/WriteBackStage.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'MIPS' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Mips.vhd:20]
+INFO: [Synth 8-256] done synthesizing module 'Basys3_Lab7_Top' (0#1) [E:/DSD2Mips/project_1/project_1.srcs/sources_1/new/Basys3.vhd:17]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 1304.668 ; gain = 610.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 1304.668 ; gain = 610.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 1304.668 ; gain = 610.980
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1304.668 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/DSD2Mips/project_1/project_1.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'clkgen'
+Finished Parsing XDC File [e:/DSD2Mips/project_1/project_1.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'clkgen'
+Parsing XDC File [E:/DSD2Mips/project_1/project_1.srcs/constrs_1/new/Basys3.xdc]
+Finished Parsing XDC File [E:/DSD2Mips/project_1/project_1.srcs/constrs_1/new/Basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/DSD2Mips/project_1/project_1.srcs/constrs_1/new/Basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Basys3_Lab7_Top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Basys3_Lab7_Top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1370.707 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 1370.707 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:21 . Memory (MB): peak = 1370.707 ; gain = 677.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:21 . Memory (MB): peak = 1370.707 ; gain = 677.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:21 . Memory (MB): peak = 1370.707 ; gain = 677.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:50 . Memory (MB): peak = 1370.707 ; gain = 677.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 465   
++---Registers : 
+	               32 Bit    Registers := 7     
+	               16 Bit    Registers := 1     
+	                5 Bit    Registers := 4     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 10    
++---RAMs : 
+	              32K Bit	(1024 X 32 bit)          RAMs := 1     
+	             1024 Bit	(32 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 16    
+	   4 Input   32 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 2     
+	  10 Input    1 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:02:18 . Memory (MB): peak = 1664.035 ; gain = 970.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------+---------------------------------------------+-----------+----------------------+------------------+
+|Module Name     | RTL Object                                  | Inference | Size (Depth x Width) | Primitives       | 
++----------------+---------------------------------------------+-----------+----------------------+------------------+
+|Basys3_Lab7_Top | U_MIPS/MEM_Stage/data_mem_inst/mips_mem_reg | Implied   | 1 K x 32             | RAM256X1S x 128  | 
+|Basys3_Lab7_Top | U_MIPS/ID_Stage/RF_inst/registers_reg       | Implied   | 32 x 32              | RAM32M x 12      | 
++----------------+---------------------------------------------+-----------+----------------------+------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:02:23 . Memory (MB): peak = 1664.035 ; gain = 970.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:02:23 . Memory (MB): peak = 1664.035 ; gain = 970.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++----------------+---------------------------------------------+-----------+----------------------+------------------+
+|Module Name     | RTL Object                                  | Inference | Size (Depth x Width) | Primitives       | 
++----------------+---------------------------------------------+-----------+----------------------+------------------+
+|Basys3_Lab7_Top | U_MIPS/MEM_Stage/data_mem_inst/mips_mem_reg | Implied   | 1 K x 32             | RAM256X1S x 128  | 
+|Basys3_Lab7_Top | U_MIPS/ID_Stage/RF_inst/registers_reg       | Implied   | 32 x 32              | RAM32M x 12      | 
++----------------+---------------------------------------------+-----------+----------------------+------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:02:24 . Memory (MB): peak = 1664.035 ; gain = 970.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |clk_wiz_0     |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |clk_wiz   |     1|
+|2     |CARRY4    |    20|
+|3     |LUT1      |     4|
+|4     |LUT2      |     9|
+|5     |LUT3      |    66|
+|6     |LUT4      |   235|
+|7     |LUT5      |   160|
+|8     |LUT6      |   893|
+|9     |RAM256X1S |   128|
+|10    |RAM32M    |    10|
+|11    |RAM32X1D  |     4|
+|12    |FDCE      |    46|
+|13    |FDRE      |   280|
+|14    |IBUF      |    17|
+|15    |OBUF      |    27|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:02:26 . Memory (MB): peak = 1780.957 ; gain = 1021.230
+Synthesis Optimization Complete : Time (s): cpu = 00:00:31 ; elapsed = 00:02:28 . Memory (MB): peak = 1780.957 ; gain = 1087.270
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1791.172 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 162 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 14 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1794.980 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 142 instances were transformed.
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 128 instances
+  RAM32M => RAM32M (inverted pins: WCLK) (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32X1D => RAM32X1D (inverted pins: WCLK) (RAMD32(x2)): 4 instances
+
+Synth Design complete | Checksum: 473f7b45
+INFO: [Common 17-83] Releasing license: Synthesis
+154 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:02:35 . Memory (MB): peak = 1794.980 ; gain = 1286.203
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.181 . Memory (MB): peak = 1794.980 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/DSD2Mips/project_1/project_1.runs/synth_1/Basys3_Lab7_Top.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 1794.980 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Basys3_Lab7_Top_utilization_synth.rpt -pb Basys3_Lab7_Top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  5 14:01:51 2025...

@@ -1,0 +1,33 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot MIPS_TB_behav xil_defaultlib.MIPS_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xil_defaultlib.globals
+Compiling module xil_defaultlib.glbl
+Compiling architecture behavioral of entity xil_defaultlib.InstructionMemory_V2 [instructionmemory_v2_default]
+Compiling architecture behavioral of entity xil_defaultlib.InstructionFetch [instructionfetch_default]
+Compiling architecture behavioral of entity xil_defaultlib.ControlUnit [controlunit_default]
+Compiling architecture behavioral of entity xil_defaultlib.RegisterFile [registerfile_default]
+Compiling architecture structural of entity xil_defaultlib.InstructionDecode [instructiondecode_default]
+Compiling architecture df of entity xil_defaultlib.HA [ha_default]
+Compiling architecture behavioral of entity xil_defaultlib.FullAdder [fulladder_default]
+Compiling architecture structural of entity xil_defaultlib.Multiplier [multiplier_default]
+Compiling architecture behavioral of entity xil_defaultlib.alu [alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.ExecuteStage [executestage_default]
+Compiling architecture behavioral of entity xil_defaultlib.data_memory [data_memory_default]
+Compiling architecture behavioral of entity xil_defaultlib.memory_stage [memory_stage_default]
+Compiling architecture behavioral of entity xil_defaultlib.writeback_stage [writeback_stage_default]
+Compiling architecture structural of entity xil_defaultlib.MIPS [mips_default]
+Compiling architecture behavioral of entity xil_defaultlib.mips_tb
+Built simulation snapshot MIPS_TB_behav
